@@ -46,7 +46,7 @@ If you find any problem during this process, you can find more information [here
 Get the sources, compile and run
 
 ```sh
-git clone git://github.com/mehah/otclient.git
+git clone git://github.com/scopz/otclient.git
 cd otclient && mkdir build && cd build
 cmake ..
 make

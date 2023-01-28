@@ -13,7 +13,7 @@ sudo pacman -Syu base-devel git cmake boost physfs openssl lua51 glew libvorbis 
 Get the source code from git
 
 ```sh
-git clone git://github.com/mehah/otclient.git
+git clone git://github.com/scopz/otclient.git
 cd otclient
 ```
 
